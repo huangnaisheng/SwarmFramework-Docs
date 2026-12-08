@@ -1,6 +1,6 @@
 # Swarm Framework — Official Documentation
 
-**Engine Compatibility:** Unreal Engine 5.4+  
+**Engine Compatibility:** Unreal Engine 5.8 (officially pre-built on Fab; C++ source compatible with UE 5.4+)  
 **Network Support:** Dedicated Server, Listen Server, and Standalone (100% Replicated)  
 **Module Type:** Runtime C++ Plugin (`SwarmFramework`)
 
