@@ -1,5 +1,7 @@
 # Swarm Framework — Official Documentation
 
+**Fab Store Page:** [Multiplayer Swarm & Pooling Framework on Fab](https://www.fab.com/listings/327d5a91-de94-46eb-a888-dda0ba3fb598)  
+**Publisher:** [EthanForge](https://www.fab.com/sellers/EthanForge) | **Support:** [2980994852@qq.com](mailto:2980994852@qq.com)  
 **Engine Compatibility:** Unreal Engine 5.8 (officially pre-built on Fab; C++ source compatible with UE 5.4+)  
 **Network Support:** Dedicated Server, Listen Server, and Standalone (100% Replicated)  
 **Module Type:** Runtime C++ Plugin (`SwarmFramework`)
